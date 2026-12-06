@@ -11,6 +11,11 @@ import Lesson32 from "./Lessons/Lesson32";
 import Lesson33 from "./Lessons/Lesson33";
 import Lesson36 from "./Lessons/Lesson36";
 import Lesson36A from "./Lessons/Lesson36A";
+import Lesson42 from "./Lessons/Lesson42";
+import Lesson47 from "./Lessons/Lesson47";
+import Lesson51 from "./Lessons/Lesson51";
+import Lesson56 from "./Lessons/Lesson56";
+import Lesson58 from "./Lessons/Lesson58";
 
 interface MenuItem {
   id: number;
@@ -33,6 +38,13 @@ const sideMenu: MenuItem[][] = [
     { id: 7, text: "Урок 33-36" },
     { id: 8, text: "Урок 36 - Assigment" },
   ],
+  [
+    { id: 0, text: "Урок 42-46" },
+    { id: 1, text: "Урок 47-51" },
+    { id: 2, text: "Урок 52-55 " },
+    { id: 3, text: "Урок 56-57 " },
+    { id: 4, text: "Урок 58-65" },
+  ],
 ];
 
 const contentItem: Record<number, Record<number, React.ComponentType>> = {
@@ -50,6 +62,13 @@ const contentItem: Record<number, Record<number, React.ComponentType>> = {
     6: Lesson33,
     7: Lesson36,
     8: Lesson36A,
+  },
+  2: {
+    0: Lesson42,
+    1: Lesson47,
+    2: Lesson51,
+    3: Lesson56,
+    4: Lesson58,
   },
 };
 
